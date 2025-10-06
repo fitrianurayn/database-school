@@ -12,3 +12,10 @@ CREATE TABLE IF NOT EXISTS siswa (
     umur INT,
     jurusan VARCHAR(20)
 );
+
+CREATE TABLE IF NOT EXISTS nilai (
+    id SERIAL PRIMARY KEY,
+    siswa_id INT REFERENCES siswa(id),
+    mata_pelajaran VARCHAR(100),
+    nilai INT
+);
